@@ -1,7 +1,7 @@
 Bem-vindo ao curso de inglês! Escolha um tópico para começar:
 
 📂 Índice 
-- 📖 [Introdução](https://github.com/KleberVales/Curso-Ingles-GitHub/wiki/_new#)
+- 📖 [Introdução](https://github.com/KleberVales/Curso-Ingles-GitHub/wiki/Introducao)
 - 🔠 [Alfabeto e Pronúncia](https://github.com/KleberVales/Curso-Ingles-GitHub/wiki/_new#)
 - 🗣️ [Vocabulário Básico](https://github.com/KleberVales/Curso-Ingles-GitHub/wiki/_new#)
 - 📚 [Gramática Essencial](https://github.com/KleberVales/Curso-Ingles-GitHub/wiki/_new#)
